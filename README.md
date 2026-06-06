@@ -19,7 +19,7 @@ An interactive quiz app built with React & Tailwind CSS.
 
 # Live Demo
 
-[Play Now](your-vercel-link-here)
+[Play Now](https://quiz-app-chi-red.vercel.app/)
 
 # What I Learned
 
