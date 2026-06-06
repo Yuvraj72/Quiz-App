@@ -1,26 +1,30 @@
 # Quiz App
 
-An interactive coding quiz app built with React to test your programming knowledge.
+An interactive quiz app built with React & Tailwind CSS.
 
 # Features
-- 10-second countdown timer per question
-- Instant answer feedback (correct/wrong highlight)
+
+- Countdown timer per question
+- Visual feedback for correct and incorrect answers
 - Score tracking with final percentage
 - Auto-advances when timer runs out
-- Responsive design
+- Responsive UI built with Tailwind CSS
 
 # Tech Stack
+
 - React.js
 - Tailwind CSS
 - Vite
 - Lucide React (icons)
 
 # Live Demo
+
 [Play Now](your-vercel-link-here)
 
 # What I Learned
+
 - React hooks (useState, useEffect)
-- Component structure and props
+- Component structure, Props, and state management
 - Timer logic with useEffect cleanup
 - Conditional rendering
-- Tailwind CSS basics through hands-on building
+- Dynamic styling with Tailwind CSS
