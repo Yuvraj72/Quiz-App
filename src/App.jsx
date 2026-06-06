@@ -56,7 +56,6 @@ function App() {
 
   }
 
-
   //Resets the whole game
   let startNewGame = () => {
     setGameState("playing");
@@ -65,8 +64,6 @@ function App() {
     setScore(0);
     setTimeLeft(QUESTION_TIME);
   }
-
-
 
   return (
     <div className="min-h-screen bg-gray-100 py-12 px-4 sm:px-6 lg:px-8">

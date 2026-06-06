@@ -1,16 +1,26 @@
-# React + Vite
+# Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive coding quiz app built with React to test your programming knowledge.
 
-Currently, two official plugins are available:
+# Features
+- 10-second countdown timer per question
+- Instant answer feedback (correct/wrong highlight)
+- Score tracking with final percentage
+- Auto-advances when timer runs out
+- Responsive design
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Tech Stack
+- React.js
+- Tailwind CSS
+- Vite
+- Lucide React (icons)
 
-## React Compiler
+# Live Demo
+[Play Now](your-vercel-link-here)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# What I Learned
+- React hooks (useState, useEffect)
+- Component structure and props
+- Timer logic with useEffect cleanup
+- Conditional rendering
+- Tailwind CSS basics through hands-on building
